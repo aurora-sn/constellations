@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Constellations — Our story written in the stars">
+  <title>Constellations</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Lecteur audio discret (autoplay après interaction) -->
+  <button type="button" class="audio-toggle" id="audioToggle" aria-label="Activer / désactiver la musique" title="Musique">
+    <span class="icon-audio" aria-hidden="true">🔇</span>
+  </button>
+  <audio id="bgMusic" loop preload="metadata">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Canvas étoiles animées (arrière-plan) -->
+  <canvas id="starsCanvas" class="stars-canvas" aria-hidden="true"></canvas>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">CONSTELLATIONS</h1>
+        <p class="hero-subtitle">Our story written in the stars <span class="twinkle">✨</span></p>
+        <a href="#timeline" class="hero-cta" id="heroCta">Begin the story</a>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- Compteur optionnel : jours depuis la rencontre -->
+    <div class="days-counter" id="daysCounter" aria-hidden="true">
+      <span class="days-number" id="daysNumber">0</span>
+      <span class="days-label">days since we met</span>
+    </div>
+
+    <!-- 2. TIMELINE VERTICALE -->
+    <section class="timeline-section" id="timeline">
+      <div class="timeline-line" aria-hidden="true"></div>
+
+      <article class="timeline-event" data-event="1">
+        <div class="event-card">
+          <span class="event-icon" aria-hidden="true">✦</span>
+          <time class="event-date" datetime="">The beginning</time>
+          <h2 class="event-title">The First Hello</h2>
+          <p class="event-text">That first message that changed everything. A simple hello that felt like the universe aligning.</p>
+        </div>
+      </article>
+
+      <article class="timeline-event" data-event="2">
+        <div class="event-card">
+          <span class="event-icon" aria-hidden="true">✦</span>
+          <time class="event-date">When time stood still</time>
+          <h2 class="event-title">The First Call</h2>
+          <p class="event-text">Hearing your voice for the first time. Words became stars, and the night felt less lonely.</p>
+        </div>
+      </article>
+
+      <article class="timeline-event" data-event="3">
+        <div class="event-card">
+          <span class="event-icon" aria-hidden="true">✦</span>
+          <time class="event-date">A moment to remember</time>
+          <h2 class="event-title">The First Smile</h2>
+          <p class="event-text">The one that made everything real. Some smiles are worth crossing galaxies for.</p>
+        </div>
+      </article>
+
+      <article class="timeline-event" data-event="4">
+        <div class="event-card">
+          <span class="event-icon" aria-hidden="true">✦</span>
+          <time class="event-date">The turning point</time>
+          <h2 class="event-title">The Realization</h2>
+          <p class="event-text">When it became clear — this wasn't just a meeting. It was the start of something meant to be.</p>
+        </div>
+      </article>
+
+      <!-- 3. SECTION FINALE — The Promise -->
+      <article class="timeline-event timeline-event--promise" data-event="promise">
+        <div class="event-card event-card--promise">
+          <span class="event-icon event-icon--promise" aria-hidden="true">🌠</span>
+          <time class="event-date">Forever</time>
+          <h2 class="event-title event-title--promise">The Promise</h2>
+          <p class="event-text event-text--promise">"If destiny allows… this will become our forever."</p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="site-footer" role="contentinfo">
+      <p>Made with <span class="heart">♥</span> among the stars</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
