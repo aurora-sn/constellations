@@ -8,8 +8,7 @@
 
   // ========== CONFIG ==========
   const CONFIG = {
-    // Date de la première rencontre (pour le compteur "X days since we met")
-    firstMeetDate: '2025-01-01', // À personnaliser (YYYY-MM-DD)
+    firstMeetDate: '2026-02-10',
     musicVolume: 0.2,
     stars: {
       count: 120,
